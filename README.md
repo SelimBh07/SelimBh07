@@ -6,7 +6,7 @@
 
 **Turning ideas into useful, well-designed web applications.**
 
-📍 Morocco · 🎓 Digital Development (CMC / OFPPT) · 🌍 Open to collaboration
+📍 Morocco · 🎓 Digital Development· 🌍 Open to collaboration
 
 [![GitHub](https://img.shields.io/badge/GitHub-SelimBh07-181717?style=for-the-badge&logo=github)](https://github.com/SelimBh07)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/salim-bouchikh-794b1028a/)
